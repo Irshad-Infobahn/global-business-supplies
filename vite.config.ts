@@ -5,7 +5,7 @@ import { componentTagger } from "lovable-tagger";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
-  base: "/global-business-supplies/",
+  base: process.env.GH_PAGES === "true" ? "/global-business-supplies/" : "/",
   server: {
     host: "::",
     port: 8080,
