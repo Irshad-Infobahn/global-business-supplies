@@ -34,7 +34,7 @@ const App = () => (
       <TooltipProvider>
         <Toaster />
         <Sonner />
-        <BrowserRouter>
+        <BrowserRouter basename="/global-business-supplies/">
           <ScrollToTop />
           <Routes>
             <Route path="/" element={<Index />} />
